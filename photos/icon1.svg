@@ -1,0 +1,28 @@
+<svg width="92" height="80" viewBox="0 0 92 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_161_160)">
+<g clip-path="url(#clip0_161_160)">
+<rect x="12" y="12" width="56" height="56" rx="6" fill="url(#paint0_linear_161_160)"/>
+<rect x="12" y="12" width="56" height="56" rx="6" fill="white"/>
+<path d="M45.9732 28C43.2998 28 40.9591 29.1565 39.5 31.1114C38.0409 29.1565 35.7002 28 33.0268 28C30.8987 28.0024 28.8584 28.8539 27.3536 30.3677C25.8488 31.8815 25.0024 33.934 25 36.0748C25 45.1916 38.4371 52.5709 39.0093 52.8757C39.1602 52.9573 39.3287 53 39.5 53C39.6713 53 39.8398 52.9573 39.9907 52.8757C40.5629 52.5709 54 45.1916 54 36.0748C53.9976 33.934 53.1512 31.8815 51.6464 30.3677C50.1416 28.8539 48.1013 28.0024 45.9732 28ZM39.5 50.7658C37.136 49.38 27.0714 43.0674 27.0714 36.0748C27.0735 34.4865 27.7016 32.9639 28.818 31.8408C29.9344 30.7177 31.448 30.0859 33.0268 30.0838C35.5449 30.0838 37.659 31.4331 38.542 33.6003C38.62 33.7914 38.7527 33.9548 38.9233 34.0699C39.0939 34.1849 39.2946 34.2463 39.5 34.2463C39.7054 34.2463 39.9061 34.1849 40.0767 34.0699C40.2473 33.9548 40.38 33.7914 40.458 33.6003C41.341 31.4292 43.4551 30.0838 45.9732 30.0838C47.552 30.0859 49.0656 30.7177 50.182 31.8408C51.2984 32.9639 51.9265 34.4865 51.9286 36.0748C51.9286 43.0569 41.8614 49.3787 39.5 50.7658Z" fill="black"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_161_160" x="-11.5" y="-7.5" width="103" height="103" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="11.75"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.09 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_161_160"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_161_160" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_161_160" x1="40" y1="12" x2="40" y2="68" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#999999"/>
+</linearGradient>
+<clipPath id="clip0_161_160">
+<rect x="12" y="12" width="56" height="56" rx="6" fill="white"/>
+</clipPath>
+</defs>
+</svg>

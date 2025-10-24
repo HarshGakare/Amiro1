@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "harshgakare",
+    "slug": "amiro",
+    "scheme": "myapp",
+    "platforms": ["ios", "android", "web"],
+    "version": "1.0.0",
+    "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "../assets/fonts/AeonikTRIAL-Bold.otf",
+            "../assets/fonts/AeonikTRIAL-BoldItalic.otf",
+            "../assets/fonts/AeonikTRIAL-Light.otf",
+            "../assets/fonts/AeonikTRIAL-Regular.otf",
+            "../assets/fonts/AeonikTRIAL-RegularItalic.otf"
+          ]
+        }
+      ]
+    ]
+  }
+}
